@@ -2,7 +2,7 @@
 Title: poidh × Smart Wallet — EIP-7702-native frontend, zero intermediary
 Image: screenshot.png
 Description:
-Live app: <DEPLOY_URL — pending Ade GitHub/Vercel login tap; interim preview https://muse.ai/files/1352866577918001/2585996038535266/p918botsk7pfv8n1hmwag4sm/index.html expires 2026-12-19>
+Live app: https://poidh-smart-wallet-theta.vercel.app
 GitHub (MIT): https://github.com/peeranky-alt/poidh-smart-wallet
 
 Paste a poidh draft URL, connect an EIP-7702 smart account on Base, create/fund and settle the bounty directly. poidh v3 requires msg.sender == tx.origin, so contract wallets revert; a 7702 account keeps its address as both origin and sender while gaining smart powers — so no adapter contract, no ephemeral operator key, no custodian. Your smart account is the on-chain issuer, escrow funds in the transaction you sign, and on acceptClaim the winning claim NFT is transferred by unmodified poidh v3 straight into your smart wallet (app verifies ownerOf after settling).
